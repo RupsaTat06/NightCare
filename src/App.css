@@ -489,3 +489,305 @@ body {
     gap: 14px;
   }
 }
+
+
+/* ============================= */
+/* Nearby Availability Section   */
+/* ============================= */
+
+.availability-section {
+  padding: 75px 9%;
+  background: #FAF9FC;
+}
+
+.availability-section .section-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.category-filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 35px;
+}
+
+.filter-btn {
+  padding: 11px 22px;
+  border: 1px solid #DED7EB;
+  border-radius: 25px;
+  background: #FFFFFF;
+  color: #594B78;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.filter-btn:hover {
+  background: #EEE8F8;
+}
+
+.filter-btn.active-filter {
+  background: #7563A8;
+  color: #FFFFFF;
+  border-color: #7563A8;
+}
+
+.facilities-container {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.facility-card {
+  background: #FFFFFF;
+  border: 1px solid #EAE5F2;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 5px 20px rgba(48, 41, 66, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.facility-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(48, 41, 66, 0.09);
+}
+
+.facility-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.facility-category {
+  color: #7563A8;
+  background: #F0ECF7;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.opening-status {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-open {
+  color: #23845A;
+}
+
+.status-closed {
+  color: #B65C5C;
+}
+
+.facility-card h3 {
+  color: #302942;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.facility-location {
+  color: #827B8E;
+  font-size: 13px;
+  margin-bottom: 22px;
+}
+
+.availability-info {
+  background: #F8F6FB;
+  border-radius: 10px;
+  padding: 14px;
+  margin-bottom: 20px;
+}
+
+.availability-info strong {
+  color: #594487;
+  font-size: 14px;
+}
+
+.availability-info p {
+  color: #827B8E;
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+.facility-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 15px;
+  border-top: 1px solid #F0EDF4;
+  color: #8A8395;
+  font-size: 11px;
+}
+
+.facility-card-footer span:last-child {
+  color: #7563A8;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.facility-card-footer span:last-child:hover {
+  color: #594487;
+}
+
+/* Responsive layout */
+
+@media (max-width: 900px) {
+  .facilities-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .availability-section {
+    padding: 55px 6%;
+  }
+
+  .facilities-container {
+    grid-template-columns: 1fr;
+  }
+
+  .facility-card {
+    padding: 20px;
+  }
+}
+
+/* Availability status styling */
+
+.availability-status {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 700;
+  color: #594487;
+}
+
+.availability-in-stock {
+  color: #23845A;
+}
+
+.availability-out-stock {
+  color: #B65C5C;
+}
+
+.availability-general {
+  color: #594487;
+}
+
+.view-details-btn {
+  border: none;
+  background: transparent;
+  color: #7563A8;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.view-details-btn:hover {
+  color: #594487;
+}
+
+/* Facility Details Popup */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(35, 29, 48, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.facility-modal {
+  position: relative;
+  width: 100%;
+  max-width: 460px;
+  background: #FFFFFF;
+  padding: 32px;
+  border-radius: 18px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.18);
+  animation: modalAppear 0.25s ease;
+}
+
+.modal-close {
+  position: absolute;
+  top: 14px;
+  right: 18px;
+  border: none;
+  background: transparent;
+  font-size: 27px;
+  color: #827B8E;
+  cursor: pointer;
+}
+
+.facility-modal h2 {
+  color: #302942;
+  font-size: 23px;
+  margin: 18px 0 10px;
+}
+
+.modal-location {
+  color: #827B8E;
+  font-size: 13px;
+  margin-bottom: 24px;
+}
+
+.modal-detail {
+  background: #F8F6FB;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.modal-detail strong {
+  color: #594487;
+  font-size: 13px;
+}
+
+.modal-detail p {
+  color: #302942;
+  margin-top: 7px;
+  font-weight: 600;
+}
+
+.modal-detail small {
+  display: block;
+  color: #827B8E;
+  margin-top: 5px;
+}
+
+.modal-disclaimer {
+  color: #827B8E;
+  font-size: 11px;
+  line-height: 1.6;
+  margin-top: 20px;
+}
+
+@keyframes modalAppear {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 500px) {
+  .facility-modal {
+    padding: 25px 20px;
+  }
+}
