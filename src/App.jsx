@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import FacilityMap from './FacilityMap'
 import './App.css'
 
 const facilities = [
@@ -278,6 +279,10 @@ function App() {
         </div>
 
       </section>
+      
+      {/* Interactive Map Section */}
+      <FacilityMap facilities={facilities} />
+
       {/* Facility Details Popup */}
       {selectedFacility && (
         <div className="modal-overlay" onClick={() => setSelectedFacility(null)}>
