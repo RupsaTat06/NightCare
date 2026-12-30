@@ -24,3 +24,6 @@ dist-ssr
 *.sw?
 .env
 .vercel
+# Local website screenshots
+screenshot/
+screenshots/
