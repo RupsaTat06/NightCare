@@ -1,4 +1,4 @@
-# 🌙 NightCare – After-Hours Healthcare & Essential Supply Availability Tracker
+# NightCare – After-Hours Healthcare & Essential Supply Availability Tracker
 
 **Know what's available. Find care when it matters.**
 
