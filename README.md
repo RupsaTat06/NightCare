@@ -10,6 +10,12 @@ It allows users to explore healthcare facilities, check reported medicine and se
 
 ---
 
+## 📸 Website Preview
+
+![NightCare Homepage](screenshot/nightcare-homepage.png)
+
+---
+
 ## 📌 Problem Statement
 
 Finding an open pharmacy, clinic, or diagnostic laboratory during late hours can be challenging. People may need to visit multiple locations just to discover whether a medicine is in stock or a particular healthcare service is available.
