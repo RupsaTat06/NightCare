@@ -22,7 +22,7 @@ Finding an open pharmacy, clinic, or diagnostic laboratory during late hours can
 
 Information about local healthcare availability is often scattered, outdated, or difficult to access.
 
-## 💡 Our Solution
+## 💡 My Solution
 
 NightCare provides a centralized platform where users can:
 
@@ -228,4 +228,4 @@ The application includes a React frontend, Supabase database integration, user a
 
 ---
 
-**NightCare – Because access to essential healthcare information should not depend on the time of day.** 🌙
+**NightCare – Because access to essential healthcare information should not depend on the time of day.** 
